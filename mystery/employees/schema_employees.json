@@ -1,0 +1,28 @@
+[
+  {
+    "name": "name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "absence_status",
+    "type": "STRING",
+    "mode": "NULLABLE"
+    "description": "If marked as 'absent', the employee is not expected to be in the office today. If they are in, they should be marked as 'present'"
+  },
+  {
+    "name": "safety_training_completed",
+    "type": "BOOLEAN",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "clock_in_time",
+    "type": "STRING",
+    "mode": "Today's clock in time for the employee"
+  },
+  {
+    "name": "contact_information",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  }
+]
