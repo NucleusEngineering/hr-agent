@@ -12,12 +12,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import os
 from google.adk.agents import Agent
 from mystery.employees.tools import query_employees, clock_in, clock_out, schema_accounts
 
-project = "" # GCP Project ID
-dataset = "" # BQ Dataset
-table = ""   # BQ Table
+project = os.environ.get("GOOGLE_CLOUD_PROJECT") # GCP Project ID
+dataset = os.environ.get("BIGQUERY_DATASET") # BQ Dataset
+table = os.environ.get("BIGQUERY_TABLE")   # BQ Table
 
 employees_agent = Agent(
     name="employee_agent",

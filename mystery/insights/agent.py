@@ -12,14 +12,13 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import os
 from google.adk.agents import Agent
 from google.adk.tools import VertexAiSearchTool
 
 
 search_insights = VertexAiSearchTool(
-    # Use fully-qualified resource name of Vertex AI Search data store in the
-    # form of 'projects/PROJECT_ID/locations/LOCATION/collections/default_collection/dataStores/DATASTORE_ID'
-    data_store_id=""
+    data_store_id=os.environ.get("VERTEX_AI_SEARCH_DATA_STORE_ID")
 )
 
 insights_agent = Agent(

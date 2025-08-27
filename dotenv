@@ -1,0 +1,15 @@
+# TODO: Update these
+GOOGLE_CLOUD_PROJECT="PROJECT_ID"
+GOOGLE_CLOUD_LOCATION="us-central1"
+
+GOOGLE_GENAI_USE_VERTEXAI=True
+AGENT_PATH="./mystery"
+SERVICE_NAME="mystery"
+APP_NAME="mystery-app"
+
+BIGQUERY_DATASET="your-bigquery-dataset"
+BIGQUERY_TABLE="your-bigquery-table"
+
+# Use fully-qualified resource name of Vertex AI Search data store in the
+# form of 'projects/PROJECT_ID/locations/LOCATION/collections/default_collection/dataStores/DATASTORE_ID'
+VERTEX_AI_SEARCH_DATA_STORE_ID="your-vertex-ai-search-data-store-id"
